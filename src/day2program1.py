@@ -1,3 +1,14 @@
-a = int(input("enter first number: "))
-b = int(input("enter second number: "))
-print("sum:",a+b,"difference:",a-b,"product:",a*b,"division:",a/b,"floor division:",a//b,"modulo:",a%b)
+firstnumber = int(input("enter first number: "))
+secondnumber= int(input("enter second number: "))
+operation=input("enter operation: ")
+if operation == "+":
+    print(f"sum:{firstnumber+secondnumber}")
+elif operation== "-":
+    print(f"difference: {firstnumber-secondnumber}")
+elif operation == "*":
+    print(f"product: {firstnumber*secondnumber}")
+elif operation == "/":
+    print(f"division: {firstnumber/secondnumber}")
+elif operation== "%":
+    print(f"modulus: {firstnumber%secondnumber}")
+    
